@@ -86,7 +86,3 @@ async function  iniciar(){
 iniciar().catch(function(erro){
     console.error("Erro ao inciar a aplicação: ", erro)
 })
-
-
-api.get('/ler', (req, res)=> {
-    res.send('Olá, mundo') })
