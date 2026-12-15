@@ -3,16 +3,19 @@
 
 <head>
     <meta charset="UTF-8">
-    <title>My CRUD in NodeJS</title>
+    <title>Cadastro</title>
 </head>
 
 <body>
-    <h2>Registrar<h2>
+    <h2>Cadastro<h2>
             <form action="/show" method="POST"> 
-                <input type="text" placeholder="Nome" name="nome">
-                <input type="email" placeholder="E-mail" name="email"> 
-                <input type="text" placeholder="Telefone" name="telefone">
-                <button type="submit">Submit</button> </form>
+                <input type="text" placeholder="Insira seu nome" name="nome">
+                <input type="text" placeholder="Insira seu gênero" name="genero"> 
+                <input type="email" placeholder="exemplo@email.com" name="email">
+                <input type="text" placeholder="Sua instituição" name="instituicao">
+                <input type="text" placeholder="Sua turma" name="turma">
+                <button type="submit">Cadastre-se</button> </form>
+                <button href="/show">Voltar</button>
 </body>
 
 </html>

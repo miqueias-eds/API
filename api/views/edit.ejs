@@ -3,24 +3,25 @@
 
     <head>
         <meta charset="UTF-8">
-        <title>Meu editar</title>
+        <title>Editar</title>
     </head>
 
     <body>
-        <h2>Editar Registro</h2>
+        <h2>Editar dados</h2>
         <% crud.forEach(function(details) { %>
             <form action="/edit/<%= details._id %>" method="POST">
-                <input type="text" value="<%= details.name %>" name="name">
-                <input type="text" value="<%= details.cpf %>" name="cpf">
-                <input type="text" value="<%= details.email %>" name="email">
-                <input type="text" value="<%= details.telefone %>" name="telefone">
+                <input type="text" value="<%= details.nome %>" name="nome">
                 <input type="text" value="<%= details.genero %>" name="genero">
-                <input type="text" value="<%= details.senha %>" name="senha">
+                <input type="email" value="<%= details.email %>" name="email">
+                <input type="text" value="<%= details.instituicao %>" name="instituicao">
+                <input type="text" value="<%= details.turma %>" name="turma">
                 <br/>
-                <button>
-                    <a href="/show">Todos</a>
+                <button type="submit">
+                 Salvar alterações
                 </button>
-                <button type="submit">Editar</button>
+                <button>
+                    <a href="/show">Voltar</a>
+                </button>
             </form>
         <% }) %>
     </body>

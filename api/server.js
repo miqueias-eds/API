@@ -29,8 +29,11 @@ api.get('/show', async (req, res) => {
 
 api.post('/show', async(req, res) =>{
     await collection.insertOne({
-        name: req.body.name,
-        surname: req.body.surname
+        nome: req.body.nome,
+        genero: req.body.genero,
+        email: req.body.email,
+        instituicao: req.body.instituicao,
+        turma: req.body.turma
     })
     res.redirect('/show')
 })
@@ -40,8 +43,11 @@ api.post('/edit/:id', async (req, res) => {
         {_id: new ObjectId(req.params.id) },
         {
             $set:{
-                name: req.body.name,
-                surname: req.body.surname 
+                nome: req.body.nome,
+                genero: req.body.genero,
+                email: req.body.email,
+                instituicao: req.body.instituicao,
+                turma: req.body.turma
             }
         }
     )
