@@ -74,8 +74,8 @@ app.get("/delete2/:id", async (req, res) => {
 async function iniciar(){
     //conectar com o mongodb
     await client.connect()
-    const db = client.db("SafeMídia2")
-    collection = db.collection("crud")
+    const db = client.db("SafeMídia")
+    collection = db.collection("CRUD")
     console.log("conectou com o nosso banco")
 
     app.listen(3000, function(){
