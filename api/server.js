@@ -71,10 +71,11 @@ async function  iniciar(){
     await client.connect()
 
     const db = client.db("MeuCRUD")
-    //cria um collection com o nome crud(create table crud)
+    //cria uma database no "data explorer" do MongoDB com o nome de "MeuCRUD"
 
     collection = db.collection("DadosRegistrados")
     console.log("Conectado com o MongoDB")
+    //Cria uma collection dentro da database no "data explorer" do MongoDB.
 
     api.listen(3000, function(){
     console.log("O nosso servidor está na porta 3000") })
