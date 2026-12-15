@@ -70,10 +70,10 @@ api.get('/delete/:id', async (req, res) =>{
 async function  iniciar(){
     await client.connect()
 
-    const db = client.db("Meu CRUD")
+    const db = client.db("MeuCRUD")
     //cria um collection com o nome crud(create table crud)
 
-    collection = db.collection("Dados registrados")
+    collection = db.collection("DadosRegistrados")
     console.log("Conectado com o MongoDB")
 
     api.listen(3000, function(){
